@@ -1,74 +1,37 @@
-# Shop Vue Firestore Demo
+# Shop - Vue + Firestore
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Shop-Vue-Firestore-Demo/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Shop-Vue-Firestore-Demo)](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Shop-Vue-Firestore-Demo?style=social)](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/stargazers)
+A Vue 3 online store with no backend server: the app reads and writes Cloud Firestore directly, Firebase Authentication handles sign-in, and Firestore security rules decide who may write. It is the Firestore counterpart of a classic API-backed storefront, made for a non-relational databases course.
 
-## Overview
+The repository ships the dataset as JSON files in `database/` plus an import script (`importData.js`) that loads them into a fresh Firebase project.
 
-A modern e-commerce demo application built with Vue.js and Google Cloud Firestore, showcasing real-time database integration, cloud-based product management, and serverless architecture. This project demonstrates how to build scalable shopping applications using Firebase services and Vue.js framework.
+**Video demo:** [YouTube walkthrough](https://www.youtube.com/watch?v=WTi2i2wHPt0)
 
-### Key Features
+## Features
 
-- 🛒 **Shopping Cart** - Real-time cart updates
-- 🔥 **Firestore Integration** - Cloud-based NoSQL database
-- 📦 **Product Management** - CRUD operations with Firestore
-- 🔐 **Firebase Authentication** - Secure user login
-- ⚡ **Real-time Updates** - Live data synchronization
-- 📱 **Responsive Design** - Mobile-optimized interface
-- 🌐 **Serverless Architecture** - No backend server required
-- 💾 **Cloud Storage** - Firebase storage integration
+- Catalogue, category and brand views, product pages
+- Email/password registration and login with Firebase Authentication; session in a Pinia store
+- Basket: a Firestore `cart` subcollection per signed-in user, `localStorage` for guests
+- Checkout data written to separate collections (shipping, invoice, payment), purchases listed in the account panel
+- Newsletter sign-up and contact form stored in Firestore
+- About, help, support, settings and a 404 view; guarded routes for settings, panel and checkout
+- An accessibility panel on every page (text size, contrast, font, motion)
 
-## Technology Stack
+## Tech stack
 
-- **Vue.js** - Frontend JavaScript framework
-- **Firebase Firestore** - NoSQL cloud database
-- **Firebase Auth** - Authentication service
-- **Firebase Storage** - Cloud file storage
-- **Vuex** - State management
-- **Vue Router** - Client-side routing
+| Part | Technology |
+| --- | --- |
+| Frontend | Vue 3, Vue Router 4, Pinia 2, Vite 5 |
+| Data and auth | Firebase JS SDK (`firebase` ^13.1.0): Firestore, Authentication, Analytics |
+| Data import | firebase-admin ^13.2.0 (`importData.js`) |
+| Styles | W3.CSS (`public/w3.css`), Sass; Tailwind CSS, PostCSS, Autoprefixer as dev dependencies |
+| Container | Docker: Node 20 build, nginx 1.27 serving `dist/` |
 
-## Project Structure
+## Pages
 
-```
-Shop-Vue-Firestore-Demo/
-├── src/
-│   ├── components/
-│   ├── views/
-│   ├── store/
-│   ├── firebase/
-│   └── router/
-├── public/
-└── README.md
-```
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
 
-## Quick Start
-
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Shop-Vue-Firestore-Demo.git
-
-# Navigate to project
-cd Shop-Vue-Firestore-Demo
-
-# Install dependencies
-npm install
-
-# Configure Firebase
-# Create .env file with Firebase credentials
-
-# Run development server
-npm run serve
-
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Documentation and a presentation are in [`docs/`](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/tree/main/docs). License: MIT, see [LICENSE](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/blob/main/LICENSE); image notes in [CREDITS.md](https://github.com/dawidolko/Shop-Vue-Firestore-Demo/blob/main/CREDITS.md).
