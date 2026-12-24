@@ -22,7 +22,7 @@ They are permissive: anyone can read every collection, including `payment_detail
 
 ### Which Firebase SDK version is it?
 
-`package.json` and the lockfile use `firebase` 13.1.0. The README badge says Firebase 9; the modular API used in the code works the same way.
+`package.json` and the lockfile use `firebase` 13.1.0. The code uses the modular API that Firebase introduced in version 9.
 
 ### Do the start scripts change package.json?
 
