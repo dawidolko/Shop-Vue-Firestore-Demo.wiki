@@ -1,5 +1,7 @@
 # Shop - Vue + Firestore
 
+![Shop - Vue + Firestore: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Shop-Vue-Firestore-Demo/images/banner.jpg)
+
 A Vue 3 online store with no backend server: the app reads and writes Cloud Firestore directly, Firebase Authentication handles sign-in, and Firestore security rules decide who may write. It is the Firestore counterpart of a classic API-backed storefront, made for a non-relational databases course.
 
 The repository ships the dataset as JSON files in `database/` plus an import script (`importData.js`) that loads them into a fresh Firebase project.
@@ -15,6 +17,12 @@ The repository ships the dataset as JSON files in `database/` plus an import scr
 - Newsletter sign-up and contact form stored in Firestore
 - About, help, support, settings and a 404 view; guarded routes for settings, panel and checkout
 - An accessibility panel on every page (text size, contrast, font, motion)
+
+![Product grid with search and the add to cart button](https://raw.githubusercontent.com/dawidolko/Shop-Vue-Firestore-Demo/main/docs/img/main.png)
+
+![Product page of a laptop with price, discount and quantity](https://raw.githubusercontent.com/dawidolko/Shop-Vue-Firestore-Demo/main/docs/img/details.png)
+
+![Admin panel with the paginated product table](https://raw.githubusercontent.com/dawidolko/Shop-Vue-Firestore-Demo/main/docs/img/paneladmin2.png)
 
 ## Tech stack
 

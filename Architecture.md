@@ -33,6 +33,8 @@ Shop-Vue-Firestore-Demo/
 | `newsletter` | Sign-ups |
 | `contact_messages` | Contact form messages |
 
+![Firebase console with the nine Firestore collections of the shop](https://raw.githubusercontent.com/dawidolko/Shop-Vue-Firestore-Demo/main/docs/img/firebase.png)
+
 ## Security rules
 
 From `database/rules.txt`: everyone may read every document; a document in `users/{userId}` may be written only by the signed-in user with that uid; any other document may be written by any signed-in user.
